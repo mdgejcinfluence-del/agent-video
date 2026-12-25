@@ -1,81 +1,4 @@
 {
- "2026-11-11": {
-  "slots": [
-   "12:30",
-   "20:30"
-  ],
-  "segments": {
-   "12:30": "createur_freelance",
-   "20:30": "commercant"
-  },
-  "done": {
-   "manuel-11:09": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1109-motion"
-   },
-   "manuel-11:13": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1113-studio"
-   },
-   "manuel-11:22": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1122-code"
-   },
-   "manuel-11:24": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1124-motion"
-   },
-   "manuel-11:29": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1129-studio"
-   },
-   "manuel-11:32": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1132-code"
-   },
-   "manuel-11:35": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1135-motion"
-   },
-   "manuel-13:49": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1349-photo"
-   },
-   "manuel-13:52": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1352-motion"
-   },
-   "manuel-13:56": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1356-visuel"
-   },
-   "manuel-13:59": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1359-charte"
-   },
-   "12:30": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1409-rendu"
-   },
-   "manuel-16:28": {
-    "tries": 1,
-    "ok": true,
-    "post": "20261111-1628-filmer"
-   }
-  }
- },
  "2026-11-12": {
   "slots": [
    "13:00",
@@ -713,5 +636,12 @@
     "post": "20261225-1657-consignes"
    }
   }
+ },
+ "2026-12-26": {
+  "slots": [
+   "13:00",
+   "18:00"
+  ],
+  "done": {}
  }
 }
