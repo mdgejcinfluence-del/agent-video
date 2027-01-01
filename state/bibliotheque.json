@@ -387,6 +387,11 @@
      "id": "20261230-1941-consignes",
      "le": "2026-12-30",
      "publiee": false
+    },
+    {
+     "id": "20270101-1455-consignes",
+     "le": "2027-01-01",
+     "publiee": false
     }
    ],
    "titre": "Tes consignes permanentes pour ChatGPT",
